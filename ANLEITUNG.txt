@@ -1,0 +1,28 @@
+NBA MyGM – offline auf dem Handy (als App)
+==========================================
+
+Am PC / Laptop (ohne Hosting):
+  index.html aus diesem Ordner (oder die einzelne index.html) per Doppelklick
+  im Browser öffnen. Alles läuft offline, auch Schrift und Design.
+
+Auf dem Handy (iPhone und Android) – einmalig online einrichten:
+  1. Diesen Ordner kostenlos hosten, z. B. mit GitHub Pages:
+     - Neues Repository auf github.com anlegen (z. B. "mygm")
+     - Alle Dateien aus diesem Ordner hochladen ("Add file" > "Upload files")
+     - Settings > Pages > Branch "main" / Ordner "/ (root)" > Save
+     - Nach 1–2 Minuten ist das Spiel unter https://DEINNAME.github.io/mygm/ erreichbar
+  2. Die Adresse auf dem Handy öffnen (iPhone: Safari, Android: Chrome)
+  3. iPhone: Teilen-Symbol > "Zum Home-Bildschirm"
+     Android: Menü (⋮) > "App installieren" bzw. "Zum Startbildschirm hinzufügen"
+  4. Die App einmal mit Internet öffnen. Danach funktioniert sie komplett
+     offline – mit allen Funktionen, Schrift und Design.
+
+Spielstände:
+  Werden auf dem jeweiligen Gerät gespeichert. Zum Übertragen in der App
+  "Sichern" drücken (Datei) und auf dem anderen Gerät importieren.
+
+Updates:
+  Neue Version einfach über die alten Dateien im Repository hochladen.
+  Die App lädt sie beim nächsten Start mit Internet automatisch.
+
+Schrift: Montserrat (SIL Open Font License, siehe FONT-LICENSE-OFL.txt).
